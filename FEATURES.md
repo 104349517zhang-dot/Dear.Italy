@@ -1,6 +1,6 @@
 # Features
 
-- [x] Original images: all 15 embedded files are stored in `assets/images` in document order.
+- [x] Original images: all 15 embedded files are stored in the project root in document order.
 - [x] Shared navigation and footer: consistent links and identity on both pages, with the current page marked active.
 - [x] Responsive homepage: introduction, three historical sections, exhibition invitation, and linked historical sources.
 - [x] Exhibition: all 15 images organized into four thematic sections with captions, available credits, and the source document's analysis.
@@ -16,3 +16,5 @@
 Credits for images 12–15 and exact image titles, dates, locations, and rights need verification; the source document does not provide them. The source also has no written analysis for images 12–15.
 
 Static review confirmed the local paths, 15 image references, and JavaScript syntax. Image files match the previous project archive; a fresh comparison to the original Word document was not possible because it was unavailable during this review.
+
+- [x] Flat project structure: both pages, shared CSS and JavaScript, and all 15 images are in the repository root, with matching relative references.

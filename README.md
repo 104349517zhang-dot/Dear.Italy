@@ -45,10 +45,9 @@ dear-italy/
 ├── README.md
 ├── FEATURES.md
 ├── PROMPT_LOG.md
-└── assets/
-    ├── css/style.css
-    ├── js/main.js
-    └── images/          # 15 original images in document order
+├── style.css
+├── main.js
+└── image1.jpg … image15.png  # 15 original images in document order
 ```
 
 ## Responsive design
@@ -74,7 +73,7 @@ Jiarui Zhang
 
 ### GitHub Pages preparation
 
-Place the contents of `dear-italy/` (including `index.html`, `exhibition.html`, and `assets/`) at the repository's publishing root. In the repository settings, enable Pages and select the branch and directory containing those files. Once deployed, replace the pending repository and website entries above with their actual links. The site uses relative paths and requires no build step. Deployment has not yet been performed.
+Place all project files, including both HTML pages, `style.css`, `main.js`, and the 15 image files, together at the repository's publishing root. In the repository settings, enable Pages and select the branch and directory containing those files. Once deployed, replace the pending repository and website entries above with their actual links. The site uses relative paths and requires no build step. Deployment has not yet been performed.
 
 ### Review and publication checklist
 

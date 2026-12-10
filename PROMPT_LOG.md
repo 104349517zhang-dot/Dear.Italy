@@ -263,3 +263,17 @@ Report which tests were actually performed, what problems were found, and what s
 ### Achieved and outstanding
 
 Formatted the source, checked local paths and fragments, verified JavaScript syntax and all 15 files against the prior project archive, reviewed references and publication gaps, documented deployment steps, and fixed lightbox focus containment and outside-image closing. The original Word file was unavailable for a fresh comparison. Actual visual viewport and interaction tests remain outstanding because local-file browser access was blocked by browser security policy. The PubMed link returned a browser check to the review tool. The original prompt's `(2)` filename is retained verbatim; the supplied file was `(1)`.
+
+## Flatten project directory
+
+### Prompt
+
+I have uploaded all project files, including CSS, jQuery, and images, directly to the root directory of my GitHub repository.
+Please flatten the local project directory and update all corresponding file paths in index.html, exhibition.html, CSS, and jQuery as necessary.
+Update README.md, FEATURES.md, and PROMPT_LOG.md to reflect the new file structure.
+Do not change any visual design, content, layout, or functionality. Only modify the file structure and relative paths.
+Verify that all file references are correct.
+
+### Achieved
+
+Moved the stylesheet, script, and all 15 images to the project root, updated HTML relative paths, verified local references, and updated the project documentation. The existing jQuery CDN reference is unchanged.
